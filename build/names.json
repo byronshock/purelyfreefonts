@@ -263,6 +263,14 @@
     },
     {
       "distinct_from": [],
+      "family": "Agrave Pro",
+      "id": "agrave-pro",
+      "in_catalog": false,
+      "names": [],
+      "superfamily_id": null
+    },
+    {
+      "distinct_from": [],
       "family": "Agu Display",
       "id": "agu-display",
       "in_catalog": false,
@@ -3736,7 +3744,7 @@
       "distinct_from": [],
       "family": "David Libre",
       "id": "david-libre",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -5078,14 +5086,6 @@
     },
     {
       "distinct_from": [],
-      "family": "Firjar",
-      "id": "firjar",
-      "in_catalog": false,
-      "names": [],
-      "superfamily_id": null
-    },
-    {
-      "distinct_from": [],
       "family": "Fixedsys Excelsior",
       "id": "fixedsys-excelsior",
       "in_catalog": false,
@@ -5479,6 +5479,14 @@
       "distinct_from": [],
       "family": "Geist Pixel",
       "id": "geist-pixel",
+      "in_catalog": false,
+      "names": [],
+      "superfamily_id": null
+    },
+    {
+      "distinct_from": [],
+      "family": "Geist Serif",
+      "id": "geist-serif",
       "in_catalog": false,
       "names": [],
       "superfamily_id": null
@@ -6169,7 +6177,7 @@
       "distinct_from": [],
       "family": "Hammersmith One",
       "id": "hammersmith-one",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -7802,7 +7810,7 @@
       "distinct_from": [],
       "family": "Kantumruy Pro",
       "id": "kantumruy-pro",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -8256,7 +8264,7 @@
       "distinct_from": [],
       "family": "Leckerli One",
       "id": "leckerli-one",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -9618,7 +9626,7 @@
       "distinct_from": [],
       "family": "Modak",
       "id": "modak",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -10310,7 +10318,7 @@
       "distinct_from": [],
       "family": "Ms Madi",
       "id": "ms-madi",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -11725,7 +11733,7 @@
       "distinct_from": [],
       "family": "Playfair Display SC",
       "id": "playfair-display-sc",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -13023,7 +13031,7 @@
       "distinct_from": [],
       "family": "Radio Canada",
       "id": "radio-canada",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -13849,7 +13857,7 @@
       "distinct_from": [],
       "family": "Ruda",
       "id": "ruda",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -15854,7 +15862,7 @@
       "distinct_from": [],
       "family": "Trirong",
       "id": "trirong",
-      "in_catalog": false,
+      "in_catalog": true,
       "names": [],
       "superfamily_id": null
     },
@@ -16639,6 +16647,14 @@
       "distinct_from": [],
       "family": "Yesteryear",
       "id": "yesteryear",
+      "in_catalog": false,
+      "names": [],
+      "superfamily_id": null
+    },
+    {
+      "distinct_from": [],
+      "family": "Yomogi",
+      "id": "yomogi",
       "in_catalog": false,
       "names": [],
       "superfamily_id": null
@@ -17537,10 +17553,6 @@
       "reason": "icon"
     },
     {
-      "name": "Brill",
-      "reason": "license"
-    },
-    {
       "name": "Britannic Bold",
       "reason": "proprietary"
     },
@@ -18061,6 +18073,10 @@
       "reason": "proprietary"
     },
     {
+      "name": "DINish",
+      "reason": "license"
+    },
+    {
       "name": "din-next-w01",
       "reason": "proprietary"
     },
@@ -18225,6 +18241,10 @@
       "reason": "proprietary"
     },
     {
+      "name": "Edwin",
+      "reason": "latin"
+    },
+    {
       "name": "Effra",
       "reason": "proprietary"
     },
@@ -18367,6 +18387,10 @@
     {
       "name": "FirgeNerd",
       "reason": "cjk"
+    },
+    {
+      "name": "Firjar",
+      "reason": "latin"
     },
     {
       "name": "Fkgrotesk",
@@ -20093,6 +20117,10 @@
       "reason": "icon"
     },
     {
+      "name": "Libron",
+      "reason": "license"
+    },
+    {
       "name": "Liga Comic Mono",
       "reason": "latin"
     },
@@ -20301,6 +20329,10 @@
       "reason": "latin"
     },
     {
+      "name": "Madhuban",
+      "reason": "latin"
+    },
+    {
       "name": "Magic R",
       "reason": "proprietary"
     },
@@ -20450,7 +20482,11 @@
     },
     {
       "name": "Mengshen Pinyin",
-      "reason": "latin"
+      "reason": "cjk"
+    },
+    {
+      "name": "Mengshen Pinyin Handwritten",
+      "reason": "cjk"
     },
     {
       "name": "Menlo",
@@ -21035,6 +21071,10 @@
     {
       "name": "Nokora",
       "reason": "latin"
+    },
+    {
+      "name": "Nordwand Mono",
+      "reason": "license"
     },
     {
       "name": "Norwester",
@@ -22049,6 +22089,10 @@
       "reason": "proprietary"
     },
     {
+      "name": "PalemonasMUFI Bold",
+      "reason": "latin"
+    },
+    {
       "name": "PalemonasMUFI Bold italic",
       "reason": "latin"
     },
@@ -22761,6 +22805,10 @@
       "reason": "cjk"
     },
     {
+      "name": "Source Han Sans HC ExtraLight",
+      "reason": "cjk"
+    },
+    {
       "name": "Source Han Sans K",
       "reason": "cjk"
     },
@@ -23021,10 +23069,6 @@
       "reason": "icon"
     },
     {
-      "name": "Text font for musical scores",
-      "reason": "latin"
-    },
-    {
       "name": "Tharlon",
       "reason": "license"
     },
@@ -23074,7 +23118,7 @@
     },
     {
       "name": "Togalite",
-      "reason": "latin"
+      "reason": "cjk"
     },
     {
       "name": "Tokyo Future",
@@ -23405,10 +23449,6 @@
       "reason": "latin"
     },
     {
-      "name": "Yomogi",
-      "reason": "cjk"
-    },
-    {
       "name": "YouYuan",
       "reason": "proprietary"
     },
@@ -23530,7 +23570,7 @@
     }
   ],
   "run": {
-    "date": "2026-10-17",
+    "date": "2026-11-20",
     "method_version": "2026-10-23"
   },
   "schema_version": "0.1.0-draft"

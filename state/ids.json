@@ -214,6 +214,11 @@
     "first_seen": "2026-09-26",
     "minted_from": "Agdasima"
   },
+  "agrave-pro": {
+    "family": "Agrave Pro",
+    "first_seen": "2026-11-20",
+    "minted_from": "Agrave Pro"
+  },
   "agu-display": {
     "family": "Agu Display",
     "first_seen": "2026-09-26",
@@ -3274,6 +3279,11 @@
     "first_seen": "2026-09-26",
     "minted_from": "Digohweli Old DO"
   },
+  "dinish": {
+    "family": "DINish",
+    "first_seen": "2026-11-20",
+    "minted_from": "DINish"
+  },
   "diphylleia": {
     "family": "Diphylleia",
     "first_seen": "2026-09-26",
@@ -3698,6 +3708,11 @@
     "family": "Edwardian Script ITC",
     "first_seen": "2026-09-26",
     "minted_from": "Edwardian Script ITC"
+  },
+  "edwin": {
+    "family": "Edwin",
+    "first_seen": "2026-11-20",
+    "minted_from": "Edwin"
   },
   "el-messiri": {
     "family": "El Messiri",
@@ -4703,6 +4718,11 @@
     "family": "Geist Pixel",
     "first_seen": "2026-09-26",
     "minted_from": "Geist Pixel"
+  },
+  "geist-serif": {
+    "family": "Geist Serif",
+    "first_seen": "2026-11-20",
+    "minted_from": "Geist Serif"
   },
   "gelasio": {
     "family": "Gelasio",
@@ -7609,6 +7629,11 @@
     "first_seen": "2026-09-26",
     "minted_from": "Libre Franklin"
   },
+  "libron": {
+    "family": "Libron",
+    "first_seen": "2026-11-20",
+    "minted_from": "Libron"
+  },
   "licorice": {
     "family": "Licorice",
     "first_seen": "2026-09-26",
@@ -8064,6 +8089,11 @@
     "first_seen": "2026-09-26",
     "minted_from": "Mada"
   },
+  "madhuban": {
+    "family": "Madhuban",
+    "first_seen": "2026-11-20",
+    "minted_from": "Madhuban"
+  },
   "madimi-one": {
     "family": "Madimi One",
     "first_seen": "2026-09-26",
@@ -8388,6 +8418,11 @@
     "family": "Mengshen Pinyin",
     "first_seen": "2026-09-26",
     "minted_from": "Mengshen Pinyin"
+  },
+  "mengshen-pinyin-handwritten": {
+    "family": "Mengshen Pinyin Handwritten",
+    "first_seen": "2026-11-20",
+    "minted_from": "Mengshen Pinyin Handwritten"
   },
   "menlo-for-powerline": {
     "family": "Menlo for Powerline",
@@ -9493,6 +9528,11 @@
     "family": "Nokyung",
     "first_seen": "2026-09-26",
     "minted_from": "Nokyung"
+  },
+  "nordwand-mono": {
+    "family": "Nordwand Mono",
+    "first_seen": "2026-11-20",
+    "minted_from": "Nordwand Mono"
   },
   "norican": {
     "family": "Norican",
@@ -11168,6 +11208,11 @@
     "family": "Palatino Linotype",
     "first_seen": "2026-09-26",
     "minted_from": "Palatino Linotype"
+  },
+  "palemonasmufi-bold": {
+    "family": "PalemonasMUFI Bold",
+    "first_seen": "2026-11-20",
+    "minted_from": "PalemonasMUFI Bold"
   },
   "palemonasmufi-bold-italic": {
     "family": "PalemonasMUFI Bold italic",
@@ -13893,6 +13938,11 @@
     "family": "Source Han Sans HC",
     "first_seen": "2026-09-26",
     "minted_from": "Source Han Sans HC"
+  },
+  "source-han-sans-hc-extralight": {
+    "family": "Source Han Sans HC ExtraLight",
+    "first_seen": "2026-11-20",
+    "minted_from": "Source Han Sans HC ExtraLight"
   },
   "source-han-sans-k": {
     "family": "Source Han Sans K",

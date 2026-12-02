@@ -1028,6 +1028,13 @@
     "reason": null,
     "sha256": "d407c1faa5800915ed7c434d62b2ecafbc26f897454afdac234594033371f820"
   },
+  "david-libre": {
+    "flags": [],
+    "key": "657d92d95523b2f16bef665d239a161ee16a365981ed61c4bed3ea32b2f5cba6",
+    "path": "specimens/david-libre.svg",
+    "reason": null,
+    "sha256": "e46c02b1302826a31e0647a9f60f34b60ad9b4bf39b8a85c24a73b057904eddc"
+  },
   "days-one": {
     "flags": [],
     "key": "f8f7884def3e0881d90137da23de735d24434ae72aa0fca9684a7824abc63fa0",
@@ -1532,6 +1539,13 @@
     "reason": null,
     "sha256": "74fb0e0fbd29bfd05ceb77160a050c2c3bcadccdbd0ef431cbd6f9a0431b7e29"
   },
+  "hammersmith-one": {
+    "flags": [],
+    "key": "1ca3d167596cca9a19d3db287d7d4fb04fff2762cde91642166220da298b10c4",
+    "path": "specimens/hammersmith-one.svg",
+    "reason": null,
+    "sha256": "41f2b0b65a74eb41ec742208392d8745b59c3b44ec3c58657efd9877c3e7c8f7"
+  },
   "handlee": {
     "flags": [],
     "key": "9dcd72b3972d08eb8438941c993e2638b6a32afd9c5c52b5447718d2224a1cf0",
@@ -1903,6 +1917,13 @@
     "reason": null,
     "sha256": "12a8564d987504e49cf61a3648baec26aed6e8ed0960413f02787cb656f66700"
   },
+  "kantumruy-pro": {
+    "flags": [],
+    "key": "70dfeacad7edb9cb02f243ecc6bdc0e4637bf4922c8c4cbd1670e5b66dfda993",
+    "path": "specimens/kantumruy-pro.svg",
+    "reason": null,
+    "sha256": "3b181958255aadaec5f7ec7860f2fa436a1c37d4ddb3f7cf7a5a82cc814bd7d8"
+  },
   "karla": {
     "flags": [],
     "key": "0d86ddb71107f07665a4dbc26516f87f1f2824dbef7497727ec70364309e50ac",
@@ -2000,6 +2021,13 @@
     "path": "specimens/league-spartan.svg",
     "reason": null,
     "sha256": "69032b376e6c238c74bd09cf0d6d7836c0145322e52c07c3090ee2b369ee9419"
+  },
+  "leckerli-one": {
+    "flags": [],
+    "key": "95576256cc96aa3092235e35d7ef198e9ccce9e7034909eb675945e71085fab8",
+    "path": "specimens/leckerli-one.svg",
+    "reason": null,
+    "sha256": "b1f64a1c3ff42f28748af590c2958ed474a9e6e2f2f02279d15b360abc85c93d"
   },
   "lekton": {
     "flags": [],
@@ -2281,6 +2309,13 @@
     "reason": null,
     "sha256": "41a01f59c78a4e5820f9ae476ab26fd7891a64d6b69d216368dac642f6f7b252"
   },
+  "merienda": {
+    "flags": [],
+    "key": "ea8bb1fb70a3473b5c936dffc798f07c907f4c3d6fad296386d7b48ad7727750",
+    "path": "specimens/merienda.svg",
+    "reason": null,
+    "sha256": "60c178b229cd0e2bdea4aa2ec69692cae9d9cddf7055c69219f86e5f5ce8daa3"
+  },
   "merriweather": {
     "flags": [],
     "key": "84d5ac8d3b4d235f3e9df899b985cd180ac4bc78f2266c024f9192fab4aed03d",
@@ -2329,6 +2364,13 @@
     "path": "specimens/mitr.svg",
     "reason": null,
     "sha256": "a2f27e4672243b8f3f5a6622930a198d99900622df7d726b90f7b96aba57124c"
+  },
+  "modak": {
+    "flags": [],
+    "key": "23284f014798f17975392fb3df7972f5837aa30e19d11eb814874fdf0b4c6a49",
+    "path": "specimens/modak.svg",
+    "reason": null,
+    "sha256": "2bc25cb81417064c4419e064bd4ea8aff270d8061c4012509deb61b665bfe180"
   },
   "mona-sans": {
     "flags": [],
@@ -2441,6 +2483,13 @@
     "path": "specimens/mrs-saint-delafield.svg",
     "reason": null,
     "sha256": "7c56927a0474dccaef68da0fc010b772b7236e52b69959a81dd93ef19fd68ac3"
+  },
+  "ms-madi": {
+    "flags": [],
+    "key": "6b8180036d77aa7e8388c9102894c4a5a48c5c870624de31249289d0f18a26b8",
+    "path": "specimens/ms-madi.svg",
+    "reason": null,
+    "sha256": "73b4c11466783b75a4af34e67345ec03fb5a095ef433ad08835f329d45cafedf"
   },
   "mukta": {
     "flags": [],
@@ -2848,6 +2897,13 @@
     "reason": null,
     "sha256": "c285341c376dc0cff2d37a856a97334c82f7409062bc8e003be6116d1305522a"
   },
+  "playfair-display-sc": {
+    "flags": [],
+    "key": "3177b03c4ba6fb86f770554ae49629055f76aea6b6d04d1391aaeb9428751f8f",
+    "path": "specimens/playfair-display-sc.svg",
+    "reason": null,
+    "sha256": "dab866dbbd2e21af7093d5fca8f5436d38061d6b2b7887ad09629d6c2ce85e48"
+  },
   "playpen-sans": {
     "flags": [],
     "key": "a13ad9fff14da6ad4b6f963d8f85662da73855d18d974582e7b9ed79d6d66296",
@@ -2994,6 +3050,13 @@
     "path": "specimens/racing-sans-one.svg",
     "reason": null,
     "sha256": "c125ee57852a3948dc273b479d8556e200e316504c402321c39f1736e7ca5409"
+  },
+  "radio-canada": {
+    "flags": [],
+    "key": "d2bd44db2f7ccdf6e6bdc29d735079ebcc43c6c305d97cf3e7ff67822753c6d8",
+    "path": "specimens/radio-canada.svg",
+    "reason": null,
+    "sha256": "2efbfcd137b58dbf0faf315370c8dfb8d6f80dbfbd43641e4e45eb9dceeab4cf"
   },
   "rajdhani": {
     "flags": [],
@@ -3197,6 +3260,13 @@
     "path": "specimens/rubik-mono-one.svg",
     "reason": null,
     "sha256": "23ae93ad8c376b45c1e70ea6d88723de59b80358c1c9ec4b24a7000f1f556839"
+  },
+  "ruda": {
+    "flags": [],
+    "key": "c7b8eb83efc2d8d7d4134e7f57e27f0e77bfe2b17f63ef983e1a6e79a13e8e34",
+    "path": "specimens/ruda.svg",
+    "reason": null,
+    "sha256": "1bca52280f2af2b2f01aa9dff3f093911faece437a7b4833fdc3bd19aae77040"
   },
   "russo-one": {
     "flags": [],
@@ -3687,6 +3757,13 @@
     "path": "specimens/tomorrow.svg",
     "reason": null,
     "sha256": "dbca7be906052dc25e903c15b3931948e9ef205103d6de3426adb6bdbc40cea3"
+  },
+  "trirong": {
+    "flags": [],
+    "key": "d5ff1de723bf9c9d34f40d7d47129d45d29524dc4dfb925726a6ae572f92b81d",
+    "path": "specimens/trirong.svg",
+    "reason": null,
+    "sha256": "f8500438f7299d77f75b20329e200e974180ffad239574fd59fdc6b8a6e71067"
   },
   "ubuntu": {
     "flags": [],
