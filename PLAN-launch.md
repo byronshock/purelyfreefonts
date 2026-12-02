@@ -104,8 +104,8 @@ Until the launch:
 *The owner's answers of 2026-11-21* (`data/reviews/site/2026-11-21.toml`; AUTHORITY.md **Soft launch**), each Claude's recommendation: the nav is Fonts, How it works, About, Tip Jar, with Privacy in the footer (`tip_jar_privacy_to_footer`); "Comes with" names up to three systems, best-known first (`comes_with_up_to_three`, Q4's loose ends); About's note is Draft A, and the empty-search message links to it (`why_not_listed_conversation`); name matches come first in every sort (`search_name_first_every_sort`).
 - [ ] **Priority 1's wording** (PLAN-REVIEWERS-1 step 8b):
   - [ ] About's "with no use restrictions";
-  - [ ] the methodology text without its "(owner ruling of …)" asides;
-  - [ ] the sentence on where the measure is chosen.
+  - [x] the methodology text without its "(owner ruling of …)" asides; *(The parts the page copies from docs/ranking-methodology.md, §1, §5's two desktop views and §11, rewritten as public text, with a test on the parts and on the built page's `<main>`.)*
+  - [x] the sentence on where the measure is chosen. *("Choose a measure in the menu by the search box": it sits under the search box on wide screens and beside it on phones.)*
 - [x] **"Comes with" names the systems** (`comes_with_names_systems`), after single-select questions on Q4's two loose ends. *(Ruled on 2026-11-21, `comes_with_up_to_three`: up to three systems, or two and a count, best-known first; every system in the details; the Linux filter unchanged.)*
 - [ ] **Step 5's first part:**
   - [ ] the Tip Jar link at the end of the header nav, and the footer's tip link removed. The one-row header is re-measured, with a question to the owner on the phone nav at 320 px;
