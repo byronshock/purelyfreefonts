@@ -6,11 +6,11 @@ This is the working checklist for Milestone 2's soft launch ([docs/milestone-2.m
 - production deploys from GitHub Actions, set up first (`deploys_actions_first`);
 - usability round 1 comes after the launch (`usability_round_1_after_launch`).
 
-**Status (2026-11-21):**
+**Status (2026-12-02):**
 - Production serves the "Coming soon." stub. `main` holds October's run on the new method since the launch run merged (#121, 7444ee8).
 - Staging shows October's run with #100 (the hopper) and #115 (no early-version line), from the preview branch.
-- Merged: #115 (no early-version line), #116 (the redraw budget), #117 (this plan's records), #118 and #119 (step 2A), #100 (the hopper), #120 (step 2A's ticks), #121 (the launch run, step 2C), which superseded #88, #122 (PR 5, step 2B) and #124 (step 2D's Caddy docs).
-- Open: step 2D's pull requests; and November's run (step 2C), which failed at `validate` on two alias rows (#123) and is replayed once #125 merges, its pull request held until after the launch.
+- Merged: #115 (no early-version line), #116 (the redraw budget), #117 (this plan's records), #118 and #119 (step 2A), #100 (the hopper), #120 (step 2A's ticks), #121 (the launch run, step 2C), which superseded #88, #122 (PR 5, step 2B), #124 (step 2D's Caddy docs), #125 (November's alias rows, #123), and #126, #127 and #128 (step 2D's methodology text, records and "Comes with").
+- Open: step 2D's #129 (search), #130 (Tip Jar) and #131 (About's note); and November's run (step 2C), replayed after #125 as #133, held as a draft until after the launch.
 
 **How to read each step:** **Who**, **Depends on** and **Done when**, as in PLAN-hopper.md. Tick each item as soon as it is done and verified. Checklists nest: a parent is ticked only when every item under it is. If an item is only partly done, leave it unticked and note what's left.
 
@@ -95,7 +95,7 @@ Until the launch:
   - [x] the site built twice, byte-identical;
   - [x] `tff-site check`;
   - [x] the held CI green. *(All 10 checks passed on its final head, bd1dde1.)*
-- [ ] Merged. Then November's run, started by hand at once (docs/milestone-refresh.md step 1's live run and npm check), its pull request held until after the launch. *(Merged 2026-11-20 as 7444ee8. November's run, [44835160086](https://github.com/byronshock/purelyfreefonts/actions/runs/44835160086), started from it the same day. Left: its pull request, held as a draft.)*
+- [x] Merged. Then November's run, started by hand at once (docs/milestone-refresh.md step 1's live run and npm check), its pull request held until after the launch. *(Merged 2026-11-20 as 7444ee8. November's run, [44835160086](https://github.com/byronshock/purelyfreefonts/actions/runs/44835160086), started from it the same day, failed at `validate` on two alias rows (#123). After their fix (#125), its replay from the month's snapshots, [46807428773](https://github.com/byronshock/purelyfreefonts/actions/runs/46807428773), from `main` at 43f89a3 on 2026-12-01, opened #133, held as a draft. As the third merged month, it is the first to show Rising (beta). Its branch leaves Merienda's specimen out and pins the 10 new ones, as #121's did.)*
 
 **Done when:** the launch run is on `main`, and November's run has opened its held pull request.
 

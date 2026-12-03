@@ -48,7 +48,7 @@ def test_config_has_the_ruled_view_names_order_and_retired_view():
     assert list(wording)[-1] == "overall"
     assert {k for k, v in wording.items() if v.get("retired")} == data.RETIRED_VIEWS
     assert {k: v["label"] for k, v in wording.items() if k in RULED} == RULED
-    assert wording["rising"]["label"] == "Rising (beta)"  # unchanged, and still unavailable
+    assert wording["rising"]["label"] == "Rising (beta)"  # unchanged
     assert all(set(v) - {"retired"} == set(views.WORDING) for v in wording.values())
     raw = tomllib.loads(CONFIG.read_text(encoding="utf-8"))["views"]
     assert [{"key": k, **v} for k, v in wording.items()] == raw
