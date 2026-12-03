@@ -16,7 +16,7 @@ file can't say how far. The view box becomes the name's: as wide as its ink (the
 record the name's advance), and ``NAME_BOX`` units tall below the top margin the file had,
 grown as the renderer grows it to hold ink below that.
 
-Only files whose sha256 ``PINS_FILE`` lists are trimmed: the 557 committed two-line specimens
+Only files whose sha256 ``PINS_FILE`` lists are trimmed: the 567 committed two-line specimens
 and the sample's 5 (``tests/fixtures/specimens``), each of whose cuts equals the path
 ``render(name_only=True)`` draws from its font. Any other file is served as it is, since a
 wrong cut would ship a plausible but wrong image, not an error. ``PINS_FILE`` is

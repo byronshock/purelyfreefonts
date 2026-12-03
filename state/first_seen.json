@@ -174,6 +174,14 @@
       "npm_fontsource": "2025-04-03"
     }
   },
+  "agrave-pro": {
+    "catalog": null,
+    "sources": {
+      "google": "2026-11-10",
+      "homebrew": "2026-10-25",
+      "npm_expo": "2026-11-13"
+    }
+  },
   "agu-display": {
     "catalog": null,
     "sources": {
@@ -3463,7 +3471,7 @@
     }
   },
   "david-libre": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2016-06-15",
       "homebrew": "2025-09-25",
@@ -4880,6 +4888,12 @@
       "homebrew": "2026-06-05",
       "npm_expo": "2026-07-16",
       "npm_fontsource": "2026-07-19"
+    }
+  },
+  "geist-serif": {
+    "catalog": null,
+    "sources": {
+      "homebrew": "2026-10-30"
     }
   },
   "gelasio": {
@@ -6597,7 +6611,7 @@
     }
   },
   "kantumruy-pro": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2022-05-12",
       "homebrew": "2025-09-25",
@@ -6780,7 +6794,7 @@
   "kode-mono": {
     "catalog": "2026-09-26",
     "sources": {
-      "google": "2024-02-14",
+      "google": "2023-05-19",
       "homebrew": "2025-09-25",
       "npm_expo": "2025-04-03",
       "npm_fontsource": "2025-04-03"
@@ -7064,7 +7078,7 @@
     }
   },
   "leckerli-one": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2011-07-20",
       "homebrew": "2025-09-25",
@@ -8228,7 +8242,7 @@
     }
   },
   "modak": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2015-02-18",
       "homebrew": "2025-09-25",
@@ -8635,7 +8649,7 @@
     }
   },
   "ms-madi": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2022-03-23",
       "homebrew": "2025-09-25",
@@ -8722,7 +8736,7 @@
   "namdhinggo": {
     "catalog": null,
     "sources": {
-      "google": "2024-02-14",
+      "google": "2023-07-05",
       "homebrew": "2025-09-25",
       "npm_expo": "2025-04-03",
       "npm_fontsource": "2025-04-04"
@@ -9937,7 +9951,7 @@
     }
   },
   "playfair-display-sc": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2012-10-26",
       "homebrew": "2025-09-25",
@@ -11533,42 +11547,63 @@
   "redaction": {
     "catalog": "2026-10-17",
     "sources": {
+      "google": "2026-10-28",
+      "homebrew": "2026-10-18",
+      "npm_expo": "2026-10-29",
       "npm_fontsource": "2025-04-22"
     }
   },
   "redaction-10": {
     "catalog": null,
     "sources": {
+      "google": "2026-10-28",
+      "homebrew": "2026-10-18",
+      "npm_expo": "2026-10-29",
       "npm_fontsource": "2025-04-21"
     }
   },
   "redaction-100": {
     "catalog": null,
     "sources": {
+      "google": "2026-10-28",
+      "homebrew": "2026-10-18",
+      "npm_expo": "2026-10-29",
       "npm_fontsource": "2025-04-21"
     }
   },
   "redaction-20": {
     "catalog": null,
     "sources": {
+      "google": "2026-10-28",
+      "homebrew": "2026-10-18",
+      "npm_expo": "2026-10-29",
       "npm_fontsource": "2025-04-21"
     }
   },
   "redaction-35": {
     "catalog": null,
     "sources": {
+      "google": "2026-10-28",
+      "homebrew": "2026-10-18",
+      "npm_expo": "2026-10-29",
       "npm_fontsource": "2025-04-21"
     }
   },
   "redaction-50": {
     "catalog": null,
     "sources": {
+      "google": "2026-10-28",
+      "homebrew": "2026-10-18",
+      "npm_expo": "2026-10-29",
       "npm_fontsource": "2025-04-22"
     }
   },
   "redaction-70": {
     "catalog": "2026-10-17",
     "sources": {
+      "google": "2026-10-28",
+      "homebrew": "2026-10-18",
+      "npm_expo": "2026-10-29",
       "npm_fontsource": "2025-04-22"
     }
   },
@@ -12140,7 +12175,7 @@
     }
   },
   "ruda": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2012-01-11",
       "homebrew": "2025-09-25",
@@ -13875,7 +13910,9 @@
   "tiny5-duo": {
     "catalog": null,
     "sources": {
-      "homebrew": "2026-09-13"
+      "google": "2026-10-28",
+      "homebrew": "2026-09-13",
+      "npm_expo": "2026-10-29"
     }
   },
   "tiro-bangla": {
@@ -14005,7 +14042,7 @@
     }
   },
   "trirong": {
-    "catalog": null,
+    "catalog": "2026-11-20",
     "sources": {
       "google": "2016-06-15",
       "homebrew": "2025-09-25",
@@ -14639,7 +14676,9 @@
   "xmind": {
     "catalog": null,
     "sources": {
-      "homebrew": "2026-09-27"
+      "google": "2026-10-20",
+      "homebrew": "2026-09-27",
+      "npm_expo": "2026-10-28"
     }
   },
   "yaldevi": {
@@ -14709,6 +14748,15 @@
       "homebrew": "2025-09-25",
       "npm_expo": "2025-04-03",
       "npm_fontsource": "2025-04-03"
+    }
+  },
+  "yomogi": {
+    "catalog": null,
+    "sources": {
+      "google": "2021-04-14",
+      "homebrew": "2025-11-20",
+      "npm_expo": "2025-05-29",
+      "npm_fontsource": "2025-05-30"
     }
   },
   "young-serif": {

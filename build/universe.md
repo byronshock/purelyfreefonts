@@ -4,10 +4,10 @@ Written by `tff-catalog universe` (milestone-1 step 4). Every universe key is in
 
 | Measure | Count |
 |---|---|
-| Families | 3123 |
-| Eligible families | 2768 |
+| Families | 3131 |
+| Eligible families | 2776 |
 | Dropped families | 355 |
-| Keys in a family | 9088 |
+| Keys in a family | 9117 |
 | Keys kept out of every family | 98 |
 | Unmapped keys (must be 0) | 0 |
 
@@ -15,24 +15,24 @@ Written by `tff-catalog universe` (milestone-1 step 4). Every universe key is in
 
 | Source | Families | Eligible | Dropped |
 |---|---|---|---|
-| fontist | 616 | 329 | 287 |
+| fontist | 617 | 330 | 287 |
 | fontsource | 2138 | 2093 | 45 |
 | foundries | 102 | 102 | 0 |
-| google_metadata | 1950 | 1923 | 27 |
-| google_repo | 2022 | 1987 | 35 |
-| homebrew_casks | 2468 | 2406 | 62 |
+| google_metadata | 1961 | 1934 | 27 |
+| google_repo | 2025 | 1990 | 35 |
+| homebrew_casks | 2484 | 2422 | 62 |
 | nerdfonts | 65 | 64 | 1 |
 
 ## Keys per namespace
 
 | Namespace | In a family | Kept out | Unmapped |
 |---|---|---|---|
-| brew-cask | 2581 | 22 | 0 |
+| brew-cask | 2596 | 22 | 0 |
 | fontist-formula | 181 | 63 | 0 |
 | foundry-family | 102 | 0 | 0 |
 | fs-id | 2167 | 9 | 0 |
-| gf-dir | 2039 | 0 | 0 |
-| gf-family | 1950 | 0 | 0 |
+| gf-dir | 2042 | 0 | 0 |
+| gf-family | 1961 | 0 | 0 |
 | nerd-folder | 68 | 4 | 0 |
 
 ## Drop reasons
@@ -519,16 +519,20 @@ None.
 
 | Id | Family | Minted from |
 |---|---|---|
-| firjar | Firjar | Firjar |
-| ioskeley-mono-term-nerd-font | Ioskeley Mono Term Nerd Font | Ioskeley Mono Term Nerd Font |
-| lexica-ultralegible | Lexica Ultralegible | Lexica Ultralegible |
-| microsoft-aptos-font-family | Microsoft Aptos font family | Microsoft Aptos font family |
+| agrave-pro | Agrave Pro | Agrave Pro |
+| dinish | DINish | DINish |
+| edwin | Edwin | Edwin |
+| geist-serif | Geist Serif | Geist Serif |
+| libron | Libron | Libron |
+| madhuban | Madhuban | Madhuban |
+| mengshen-pinyin-handwritten | Mengshen Pinyin Handwritten | Mengshen Pinyin Handwritten |
+| nordwand-mono | Nordwand Mono | Nordwand Mono |
+| palemonasmufi-bold | PalemonasMUFI Bold | PalemonasMUFI Bold |
+| source-han-sans-hc-extralight | Source Han Sans HC ExtraLight | Source Han Sans HC ExtraLight |
 
 ## Display names changed this run (record the old name in data/aliases.csv)
 
-| Id | Registry name | Current name |
-|---|---|---|
-| microsoft-selawik | Microsoft Selawik | Selawik |
+None.
 
 ## Registry ids no source listed this run
 
@@ -540,6 +544,7 @@ None.
 | big-shoulders-stencil-display | Big Shoulders Stencil Display |
 | big-shoulders-stencil-text | Big Shoulders Stencil Text |
 | big-shoulders-text | Big Shoulders Text |
+| brill | Brill |
 | charis | Charis |
 | finlandica | Finlandica |
 | gentium | Gentium |
@@ -551,6 +556,7 @@ None.
 | scheherazade | Scheherazade |
 | selawik | Selawik |
 | sn-pro-font-family | SN Pro Font Family |
+| text-font-for-musical-scores | Text font for musical scores |
 | yaldevi-colombo | Yaldevi Colombo |
 
 Every key's family is listed in build/review/universe-keys.md (not committed).

@@ -288,7 +288,7 @@
     "average-sans": {
       "entered": "2026-10-17",
       "member": true,
-      "runs_outside": 0
+      "runs_outside": 1
     },
     "averia-libre": {
       "entered": "2026-10-17",
@@ -353,7 +353,7 @@
     "basic": {
       "entered": "2026-10-17",
       "member": true,
-      "runs_outside": 0
+      "runs_outside": 1
     },
     "baskervville": {
       "entered": "2026-10-17",
@@ -618,7 +618,7 @@
     "coming-soon": {
       "entered": "2026-10-17",
       "member": true,
-      "runs_outside": 0
+      "runs_outside": 1
     },
     "commissioner": {
       "entered": "2026-10-17",
@@ -732,6 +732,11 @@
     },
     "darker-grotesque": {
       "entered": "2026-10-17",
+      "member": true,
+      "runs_outside": 0
+    },
+    "david-libre": {
+      "entered": "2026-11-20",
       "member": true,
       "runs_outside": 0
     },
@@ -1095,6 +1100,11 @@
       "member": true,
       "runs_outside": 0
     },
+    "hammersmith-one": {
+      "entered": "2026-11-20",
+      "member": true,
+      "runs_outside": 0
+    },
     "handlee": {
       "entered": "2026-10-17",
       "member": true,
@@ -1360,6 +1370,11 @@
       "member": true,
       "runs_outside": 0
     },
+    "kantumruy-pro": {
+      "entered": "2026-11-20",
+      "member": true,
+      "runs_outside": 0
+    },
     "karla": {
       "entered": "2026-10-17",
       "member": true,
@@ -1427,6 +1442,11 @@
     },
     "league-spartan": {
       "entered": "2026-10-17",
+      "member": true,
+      "runs_outside": 0
+    },
+    "leckerli-one": {
+      "entered": "2026-11-20",
       "member": true,
       "runs_outside": 0
     },
@@ -1670,6 +1690,11 @@
       "member": true,
       "runs_outside": 0
     },
+    "modak": {
+      "entered": "2026-11-20",
+      "member": true,
+      "runs_outside": 0
+    },
     "mona-sans": {
       "entered": "2026-10-17",
       "member": true,
@@ -1747,6 +1772,11 @@
     },
     "mrs-saint-delafield": {
       "entered": "2026-10-17",
+      "member": true,
+      "runs_outside": 0
+    },
+    "ms-madi": {
+      "entered": "2026-11-20",
       "member": true,
       "runs_outside": 0
     },
@@ -2040,6 +2070,11 @@
       "member": true,
       "runs_outside": 0
     },
+    "playfair-display-sc": {
+      "entered": "2026-11-20",
+      "member": true,
+      "runs_outside": 0
+    },
     "playpen-sans": {
       "entered": "2026-10-17",
       "member": true,
@@ -2142,6 +2177,11 @@
     },
     "racing-sans-one": {
       "entered": "2026-10-17",
+      "member": true,
+      "runs_outside": 0
+    },
+    "radio-canada": {
+      "entered": "2026-11-20",
       "member": true,
       "runs_outside": 0
     },
@@ -2287,6 +2327,11 @@
     },
     "rubik-mono-one": {
       "entered": "2026-10-17",
+      "member": true,
+      "runs_outside": 0
+    },
+    "ruda": {
+      "entered": "2026-11-20",
       "member": true,
       "runs_outside": 0
     },
@@ -2637,6 +2682,11 @@
     },
     "tomorrow": {
       "entered": "2026-10-17",
+      "member": true,
+      "runs_outside": 0
+    },
+    "trirong": {
+      "entered": "2026-11-20",
       "member": true,
       "runs_outside": 0
     },
@@ -3198,7 +3248,7 @@
       "adwaita-mono": {
         "entered": "2026-10-17",
         "member": true,
-        "runs_outside": 0
+        "runs_outside": 1
       },
       "agave": {
         "entered": "2026-10-17",
@@ -3353,12 +3403,12 @@
       "ia-writer-mono": {
         "entered": "2026-10-17",
         "member": true,
-        "runs_outside": 0
+        "runs_outside": 1
       },
       "ia-writer-quattro": {
         "entered": "2026-10-17",
         "member": true,
-        "runs_outside": 0
+        "runs_outside": 1
       },
       "ibm-3270": {
         "entered": "2026-10-17",
@@ -3865,7 +3915,7 @@
       "ia-writer-mono": {
         "entered": "2026-10-17",
         "member": true,
-        "runs_outside": 0
+        "runs_outside": 1
       },
       "ibm-3270": {
         "entered": "2026-10-17",
@@ -5198,6 +5248,507 @@
         "runs_outside": 0
       }
     },
-    "rising": {}
+    "rising": {
+      "alex-brush": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "alfa-slab-one": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "amiri": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "anton": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "archivo": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "archivo-black": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "archivo-narrow": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "arimo": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "atkinson-hyperlegible": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "baloo-2": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "barlow": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "barlow-condensed": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "barlow-semi-condensed": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "bebas-neue": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "bodoni-moda": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "bricolage-grotesque": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "caladea": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "carlito": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "caveat": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "chakra-petch": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "cinzel": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "commit-mono": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "cormorant": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "cormorant-garamond": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "courier-prime": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "crimson-pro": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "crimson-text": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "dm-mono": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "dm-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "dm-serif-display": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "eb-garamond": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "figtree": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "fira-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "fira-sans-condensed": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "frank-ruhl-libre": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "fraunces": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "fredoka": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "geist": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "geist-mono": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "golos-text": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "google-sans-code": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "great-vibes": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "hammersmith-one": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "hanken-grotesk": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "heebo": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "ibm-plex-mono": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "ibm-plex-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "ibm-plex-sans-condensed": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "instrument-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "instrument-serif": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "inter": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "inter-tight": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "jetbrains-mono": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "jost": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "latin-modern": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "lexend": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "libre-baskerville": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "libre-franklin": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "literata": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "lora": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "manrope": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "martian-mono": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "mona-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "montserrat": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "mukta": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "newsreader": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "noto-naskh-arabic": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "nunito": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "onest": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "orbitron": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "oswald": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "outfit": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "permanent-marker": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "playfair-display": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "plus-jakarta-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "press-start-2p": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "public-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "quicksand": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "rajdhani": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "readex-pro": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "rethink-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "roboto": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "roboto-serif": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "roboto-slab": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "rubik": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "saira-condensed": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "sarabun": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "sofia-sans": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "sora": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "source-sans-3": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "source-serif-4": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "space-grotesk": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "space-mono": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "spectral": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "unbounded": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "urbanist": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "vazirmatn": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "vt323": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "yellowtail": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      },
+      "zilla-slab": {
+        "entered": "2026-11-20",
+        "member": true,
+        "runs_outside": 0
+      }
+    }
   }
 }
