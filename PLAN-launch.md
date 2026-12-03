@@ -106,7 +106,7 @@ Until the launch:
   - [x] About's "with no use restrictions"; *(2026-11-21: the second paragraph of the note's Draft A, `why_not_listed_conversation`; the issue forms' license rule says it too.)*
   - [x] the methodology text without its "(owner ruling of …)" asides; *(The parts the page copies from docs/ranking-methodology.md, §1, §5's two desktop views and §11, rewritten as public text, with a test on the parts and on the built page's `<main>`.)*
   - [x] the sentence on where the measure is chosen. *("Choose a measure in the menu by the search box": it sits under the search box on wide screens and beside it on phones.)*
-- [ ] **"Comes with" names the systems** (`comes_with_names_systems`), after single-select questions on Q4's two loose ends.
+- [x] **"Comes with" names the systems** (`comes_with_names_systems`), after single-select questions on Q4's two loose ends. *(Ruled on 2026-11-21, `comes_with_up_to_three`: up to three systems, or two and a count, best-known first; every system in the details; the Linux filter unchanged.)*
 - [x] **Step 5's first part:**
   - [x] the Tip Jar link at the end of the header nav, and the footer's tip link removed. The one-row header is re-measured, with a question to the owner on the phone nav at 320 px; *(2026-11-21: the owner moved Privacy to the footer's last line, `tip_jar_privacy_to_footer`, so the nav is Fonts, How it works, About, Tip Jar, at most 277 px. Re-measured in Chromium and Firefox: one line at 320 px, one row from 320 to 1280 px, and 52rem kept. The first-screen and privacy tests pass in both.)*
   - [x] "No listed font matches “…”." when search alone finds nothing, with the link to About's note (`why_not_listed_conversation`'s `no_match`);
