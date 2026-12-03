@@ -4,8 +4,9 @@
 foundries outside the big directories (League of Moveable Type, Velvetyne,
 Collletttivo, Open Foundry, Roundo on Fontshare). Ruling M12 (a): Claude seeds
 it once from the foundry sites and the owner reviews it with gate C; the sites
-are never scraped. Being on the list only adds a candidate to the universe; it
-is never popularity.
+are never scraped. Since the owner's ruling font_requests of 2026-09-29 the list
+also takes families added on request, each with the day it was added. Being on
+the list only adds a candidate to the universe; it is never popularity.
 
 **Fetch.** The list (``Settings.list_file``, from the repository root, which is
 ``ctx.paths.root`` when the fetch context carries paths) is read
@@ -36,7 +37,9 @@ several foundries list is one key, as the universe would fold it anyway.
   and Collletttivo. A URL whose check answered one of ``gone_statuses`` is
   left out and counted in the ``gone_urls`` attr; the family stays live,
   because a site move is no withdrawal and the owner reviews the notes.
-  ``foundry`` lists the foundry ids.
+  ``foundry`` lists the foundry ids. A family added by request (owner ruling
+  font_requests of 2026-09-29) carries the attr ``added_by_request``, the day it
+  joined the list; the list never says who asked, and neither does the record.
 - A ``LicenseFact`` per distinct license string of the family, ``raw``
   exactly as the list gives it: the foundry's own wording, "NOASSERTION" when
   it states none (an empty string counts as that). L1
@@ -58,6 +61,7 @@ from tff_catalog.config_model import (
     SCHEMA_VERSION,
     ConfigError,
     FoundriesConfig,
+    FoundryFamily,
     from_mapping,
     load_toml,
 )
@@ -93,6 +97,7 @@ HOSTS = (
     "github.com",
     "gitlab.com",
     "open-foundry.com",
+    "openmono.com",
     "www.fontshare.com",
     "www.theleagueofmoveabletype.com",
 )
@@ -142,6 +147,10 @@ class ListedFamily:
     license: str  # as written; "" or "NOASSERTION" when the foundry states none
     repository: str = ""
     files: tuple[str, ...] = ()  # font file URLs (added 2026-09-26; older snapshots lack it)
+    # A family added after the seeding: the day, YYYY-MM-DD, and whether it was asked for
+    # (added 2026-12-03, written only for such a family; older snapshots lack both).
+    added: str = ""
+    by_request: bool = False
 
 
 @dataclass(frozen=True, slots=True)
@@ -197,6 +206,7 @@ def list_doc(cfg: FoundriesConfig) -> dict[str, Any]:
                         "license": fam.license,
                         "repository": fam.repository,
                         "files": list(fam.files),
+                        **_added_doc(fam),
                     }
                     for fam in foundry.families
                 ],
@@ -204,6 +214,14 @@ def list_doc(cfg: FoundriesConfig) -> dict[str, Any]:
             for foundry_id, foundry in sorted(cfg.foundries.items())
         },
     }
+
+
+def _added_doc(fam: FoundryFamily) -> dict[str, Any]:
+    """``added`` and ``by_request`` of a family added after the seeding; nothing for the rest,
+    so a seeded family's entry reads as it always has."""
+    if not fam.added and not fam.by_request:
+        return {}
+    return {"added": fam.added, "by_request": fam.by_request}
 
 
 def read_list(doc: object, where: str = LIST_EXTRACT) -> FoundryList:
@@ -395,7 +413,9 @@ def family_records(
         files.update(fam.files)
     key = SourceKey(NAMESPACE, name)
     found = {"foundry": ",".join(sorted({fid for fid, _ in listed}))}
-    extra = {"gone_urls": len(lost)} if lost else {}
+    extra: dict[str, Any] = {"gone_urls": len(lost)} if lost else {}
+    if asked := sorted(fam.added for _, fam in listed if fam.by_request and fam.added):
+        extra["added_by_request"] = asked[0]  # the first day any foundry entry was asked for
     out: list[Record] = [
         UniverseRecord(
             source=NAME,

@@ -17,6 +17,7 @@ import re
 import tomllib
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from datetime import date
 from functools import cache
 from urllib.parse import urlsplit
 
@@ -43,6 +44,9 @@ M12_FOUNDRIES = (
     "open-foundry",
     "fontshare",
 )
+
+# The day Claude seeded config/foundries.toml; a family with `added` joined it later.
+SEEDED = date(2026, 9, 25)
 
 # Noto families that are Latin text families, not script-specific ones.
 NOTO_LATIN = frozenset(
@@ -236,7 +240,8 @@ def test_m12_foundries_are_present() -> None:
 
 @pytest.mark.parametrize("foundry_id", sorted(foundries().foundries))
 def test_families_are_sorted_unique_and_complete(foundry_id: str) -> None:
-    families = foundries().foundries[foundry_id].families
+    foundry = foundries().foundries[foundry_id]
+    families = foundry.families
     names = [f.name for f in families]
     assert names == sorted(names, key=str.casefold)
     assert len({n.casefold() for n in names}) == len(names)
@@ -249,7 +254,19 @@ def test_families_are_sorted_unique_and_complete(foundry_id: str) -> None:
                 parts = urlsplit(url)
                 assert parts.scheme == "https", url
                 assert parts.netloc, url
-                assert parts.path.strip("/"), f"{family.name}: {url} is a bare host"
+                # A bare host is the foundry's home page, not a family's, unless the font
+                # has a site of its own (openmono.com; Anomaly's is anoma.ly).
+                own_site = url == family.url and parts.hostname != urlsplit(foundry.url).hostname
+                assert parts.path.strip("/") or own_site, f"{family.name}: {url} is a bare host"
+
+
+@pytest.mark.parametrize("foundry_id", sorted(foundries().foundries))
+def test_a_family_added_later_says_when(foundry_id: str) -> None:
+    """Owner ruling font_requests: the list records the day a family joined it, after the
+    seeding of 2026-09-25, and whether it was asked for."""
+    for family in foundries().foundries[foundry_id].families:
+        if family.added or family.by_request:
+            assert date.fromisoformat(family.added) > SEEDED, family.name
 
 
 @pytest.mark.parametrize("foundry_id", sorted(foundries().foundries))

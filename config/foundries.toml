@@ -29,6 +29,14 @@
 # license = "SIL Open Font License 1.1"
 # repository = "https://gitlab.com/velvetyne/sligoil"   # optional
 # files = ["https://gitlab.com/velvetyne/sligoil/-/raw/<commit>/fonts/..."]   # optional
+# added = "2026-12-03"              # optional: the day a family joined after the seeding
+# by_request = true                 # optional: someone asked for it; needs `added`
+#
+# Families added on request (owner ruling font_requests of 2026-09-29, AUTHORITY.md,
+# "Every qualifying font is listed"): anyone may ask for a missing font, Claude checks it
+# against the gates and the link policy, and the owner rules in chat. An accepted family
+# goes under its maker's own foundry id, with `added` and `by_request = true`. The list
+# says when a family was added and that it was asked for, never who asked.
 #
 # files: one font file per family, pinned to the repository's commit of 2026-09-26, so
 # the Latin gate and L3 can read a family only this list knows (without a file it fails
@@ -813,3 +821,35 @@ url = "https://www.fontshare.com/fonts/roundo"
 license = "sil_ofl"
 repository = "https://github.com/itfoundry/roundo"
 files = ["https://raw.githubusercontent.com/itfoundry/roundo/f7e77db4300d2c7ce0176f42196cd35fc1c91c42/build/Roundo-Regular.ttf"]
+
+# --- Families added on request ---------------------------------------------------
+
+[foundries.anomaly]
+# Added on request (owner rulings request_openmono, openmono_kinky_own_family and
+# openmono_links of 2026-12-03, data/reviews/config/2026-12-03.toml). Anomaly made
+# OpenMono for OpenCode; it is built on Iosevka. Read on 2026-12-03: openmono.com and
+# the repository's README say SIL Open Font License 1.1, and OFL.txt names no Reserved
+# Font Name. openmono.com is the font's own page (the foundry's is anoma.ly), and it
+# offers every family. The files are pinned to the commit of release v1.001.
+name = "Anomaly"
+url = "https://anoma.ly"
+
+[[foundries.anomaly.families]]
+name = "OpenMono"
+url = "https://openmono.com"
+license = "SIL Open Font License 1.1"
+repository = "https://github.com/anomalyco/openmono"
+files = ["https://raw.githubusercontent.com/anomalyco/openmono/3eeaab3859c4bc7e4bb1a3502900fcdb6c6cffff/fonts/OpenMono/ttf/OpenMono-Regular.ttf"]
+added = "2026-12-03"
+by_request = true
+
+# A family of its own (openmono_kinky_own_family): OpenMono with eleven letters'
+# alternate shapes as its defaults, under its own family name.
+[[foundries.anomaly.families]]
+name = "OpenMono Kinky"
+url = "https://openmono.com"
+license = "SIL Open Font License 1.1"
+repository = "https://github.com/anomalyco/openmono"
+files = ["https://raw.githubusercontent.com/anomalyco/openmono/3eeaab3859c4bc7e4bb1a3502900fcdb6c6cffff/fonts/OpenMonoKinky/ttf/OpenMonoKinky-Regular.ttf"]
+added = "2026-12-03"
+by_request = true
