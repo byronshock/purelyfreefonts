@@ -302,7 +302,6 @@ HASH_CASES = [
     # Overall retired (owner ruling of 2026-09-30): an old link opens the default view.
     ("#rank=overall", ""),
     ("#rank=overall&cat=serif&var=1", "#cat=serif&var=1"),
-    ("#rank=rising", ""),  # Rising is not available yet: the default
     ("#rank=bogus&cat=serif", "#cat=serif"),
     ("#cat=serif&rank=desktop_chosen", "#rank=desktop_chosen&cat=serif"),
     ("#cat=", ""),
@@ -349,6 +348,9 @@ HASH_CASES = [
 
 def test_hash_parse_and_serialise(parts: Parts, index: dict[str, Any]) -> None:
     cases = [[given, want] for given, want in HASH_CASES]
+    # Rising is shown from the third month of merged runs (docs/catalog-schema.md); until then
+    # a link to it opens the default view.
+    cases.append(["#rank=rising", "#rank=rising" if "rising" in index["r"] else ""])
     font = index["ids"][0]
     cases.append([f"#font={font}", f"#font={font}"])
     cases.append(
@@ -393,7 +395,7 @@ def test_setstate_partials_are_validated_like_the_hash(parts: Parts, index: dict
         ["limited", "android"],
         ["attr", "windows"],
         "",
-        "project",  # Rising is not available yet: the default, Projects
+        "rising" if "rising" in index["r"] else "project",  # until it's shown: the default
         "coding" if "coding" in index["r"] else "project",
         "name",
         None,
@@ -1495,6 +1497,11 @@ BARS_JS = """() => Array.from(document.querySelectorAll('#list > li.font'), (li)
     held: cell.classList.contains('is-held'),
     fill: bar ? bar.className : null,
     share: bar ? parseFloat(style.width) / bar.getBoundingClientRect().width : null,
+    // A hollow bar is never narrower than its two borders.
+    least: bar
+      ? (parseFloat(style.borderLeftWidth) + parseFloat(style.borderRightWidth))
+        / bar.getBoundingClientRect().width
+      : null,
     hollow: style
       ? parseFloat(style.borderTopWidth) > 0 && style.backgroundColor !== style.borderTopColor
       : null,
@@ -1511,11 +1518,11 @@ def test_score_bars_match_the_scores_and_held_fonts_are_hollow(
     """Owner rulings of 2026-09-29 and 2026-09-30 (score_display, score_held_fonts,
     held_marker_style, held_marker_dev_apps) and of 2026-11-03 (held_legend_to_tag): each
     ranked row's bar is its score long, the list is in score order, a held font's bar is
-    hollow and its row's tags end with "Score from one kind of source", hidden from screen
-    readers, which hear it in the score, and Developers & apps marks no row but shows its
-    note. The tag follows the view, its list going with it when it was the row's only tag, and
-    such a list is hidden too, before the download link as the server draws it. There is no
-    legend. Filters never change a score."""
+    hollow (and never narrower than its two borders) and its row's tags end with "Score from
+    one kind of source", hidden from screen readers, which hear it in the score, and
+    Developers & apps marks no row but shows its note. The tag follows the view, its list
+    going with it when it was the row's only tag, and such a list is hidden too, before the
+    download link as the server draws it. There is no legend. Filters never change a score."""
     guarded, page = open_list(guarded_context, viewport={"width": 1280, "height": 900})
     server = page.evaluate(TAGS_JS)
     own = {
@@ -1539,7 +1546,7 @@ def test_score_bars_match_the_scores_and_held_fonts_are_hollow(
                 continue
             score = int(found[1])
             assert row["fill"] == f"bar b{score}", row
-            assert row["share"] == pytest.approx(score / 100, abs=0.02), row
+            assert row["share"] == pytest.approx(max(score / 100, row["least"]), abs=0.02), row
             assert row["held"] == row["hollow"] == bool(found[2]), row
         for row in got:
             assert row["tag"] == ([HELD_TAG, "true"] if row["held"] else None), row
