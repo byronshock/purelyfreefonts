@@ -21,7 +21,7 @@
 | rising | 139 | 0 | 139 | 0 | 0 | 0 | 0 |
 | catalog | – | – | – | – | 10 | 0 | 0 |
 
-Flags: 1018 (entry 21, exit 10, move 38, license 687, spearman 1, share_jump 67, guard 4, pit 38, crosscheck 126, disagreement 19, term 6, growth 1).
+Flags: 1019 (entry 21, exit 10, move 38, license 687, spearman 1, share_jump 67, guard 4, pit 38, crosscheck 126, disagreement 19, term 6, growth 1, specimen 1).
 
 ## Entries
 
@@ -1026,7 +1026,7 @@ Store sources whose snapshots grew fast.
 
 Catalog fonts that may be previewed but have no image.
 
-None.
+- Merienda: left out by hand on November's run's branch (#133), as on staging and the launch run (#121): its names-only cut can't be pinned until step 7d's redraw (PLAN-launch.md step 2A)
 
 ## Numbering gaps
 
