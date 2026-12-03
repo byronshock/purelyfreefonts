@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@claude'
 created_date: '2026-12-02 04:06'
-updated_date: '2026-12-03 16:51'
+updated_date: '2026-12-03 16:58'
 labels: []
 dependencies: []
 references:
@@ -39,9 +39,9 @@ Facts from a web read on 2026-12-01, not yet checked by the pipeline:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 The owner has ruled in chat, with the rulings recorded under `data/reviews/`, on accepting OpenMono, on whether OpenMono Kinky is a family of its own or a style of OpenMono, on its download link (gate K), and on OpenMono Nerd as a Nerd Font build by the maker
-- [ ] #2 The license and Latin gates pass on files pinned to a commit: the OFL text in `config/license-texts.toml` and a Regular font file in `config/foundries.toml`
-- [ ] #3 OpenMono is in `config/foundries.toml` with the date it was added and that it came by request, never who asked
+- [x] #1 The owner has ruled in chat, with the rulings recorded under `data/reviews/`, on accepting OpenMono, on whether OpenMono Kinky is a family of its own or a style of OpenMono, on its download link (gate K), and on OpenMono Nerd as a Nerd Font build by the maker
+- [x] #2 The license and Latin gates pass on files pinned to a commit: the OFL text in `config/license-texts.toml` and a Regular font file in `config/foundries.toml`
+- [x] #3 OpenMono is in `config/foundries.toml` with the date it was added and that it came by request, never who asked
 - [ ] #4 The releases of anomalyco/openmono are collected as a main-channel repository, and every release file maps to a family through the alias table, the Nerd files as Nerd builds
 - [ ] #5 The change lands on `main` only after November's run has merged
 - [ ] #6 The first monthly run after it lands shows OpenMono in `review.md` as passing the gates and unranked, and snapshots its GitHub releases
@@ -67,4 +67,6 @@ Facts from a web read on 2026-12-01, not yet checked by the pipeline:
 Checked by hand with the pipeline's own functions on the files at commit 3eeaab3859c4bc7e4bb1a3502900fcdb6c6cffff (tag v1.001): latin.glyph_test gives extended for OpenMono-Regular.ttf and OpenMonoKinky-Regular.ttf (no Kernel or Core code point missing, Latin share 0.63); both are monospace; name IDs 13 and 14 name only the OFL. OFL.txt (sha256 1cd7104e...) matches no canonical text because the disclaimer lacks the word 'any', so it is a researched text; read whole, it names no restriction and no other license.
 
 Alias rows cannot be added before the family is in a run's universe: validate's alias_target check fails a row whose family is no family that run, and a replay of November's snapshots has no OpenMono. So the miner's table holds the mapping, and the rows land at the first run that collects the releases (gate A). The Nerd link and its label follow those rows.
+
+2026-12-03, draft pull request #136 (claude/openmono-on-request), held until #133 merges. Criteria 1 to 3 are met in it: the four rulings are in data/reviews/config/2026-12-03.toml; the pinned OFL.txt and Regular files pass the license and Latin checks, run by hand with license_l3 and latin.glyph_test; config/foundries.toml lists both families with added = 2026-12-03 and by_request, which tests/collectors/foundries/test_foundries.py pins. A local offline replay of 2026-11-20 from the branch passes every hard check and leaves the catalog as #133 has it. Open: criterion 4's alias rows, 6 and 7 wait for the first run that collects the releases; 5 for the merge after #133.
 <!-- SECTION:NOTES:END -->
