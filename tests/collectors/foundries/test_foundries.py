@@ -203,8 +203,20 @@ def test_settings_reject_bad_values(changes: dict[str, Any], message: str) -> No
         ('license = "OFL"\n', 'license = "OFL"\nlicence = "OFL"\n', "unknown key"),
         (f'url = "{ELM_PAGE}"', 'url = "http://open-foundry.com/fonts/elm-script"', "https"),
         ("schema = 1", "schema = 2", "schema 2"),
+        ('license = "OFL"\n', 'license = "OFL"\nadded = "3 Dec 2026"\n', "is not a date"),
+        ('license = "OFL"\n', 'license = "OFL"\nadded = "2026-02-30"\n', "is not a date"),
+        ('license = "OFL"\n', 'license = "OFL"\nby_request = true\n', "needs its added date"),
+        ('license = "OFL"\n', 'license = "OFL"\nby_request = "yes"\n', "by_request"),
     ],
-    ids=["unknown-key", "plain-http", "schema"],
+    ids=[
+        "unknown-key",
+        "plain-http",
+        "schema",
+        "added-not-iso",
+        "added-no-such-day",
+        "request-without-date",
+        "request-not-a-bool",
+    ],
 )
 def test_a_bad_list_fails_the_fetch(tmp_path: Path, old: str, new: str, message: str) -> None:
     settings = write_list(tmp_path, SYNTH_LIST.replace(old, new))
@@ -566,3 +578,69 @@ def test_a_family_s_font_files_become_regular_file_refs() -> None:
     fam = ListedFamily("Birch Mono", "https://example.org/birch", "OFL", "", (url,))
     (record, _) = family_records("Birch Mono", [("birch-foundry", fam)], frozenset())
     assert record.files == (FontFileRef(url=url, role="regular"),)
+
+
+# --- families added on request (owner ruling font_requests of 2026-09-29) ---------------------
+
+ASKED = 'license = "OFL"\nadded = "2026-12-03"\nby_request = true\n'
+
+
+def test_a_family_added_on_request_keeps_its_date_and_never_who_asked(tmp_path: Path) -> None:
+    settings = write_list(tmp_path, SYNTH_LIST.replace('license = "OFL"\n', ASKED))
+    snap, _ = synth_fetch(tmp_path, settings)
+    listed = {
+        fam["name"]: fam
+        for foundry in snap.load_json(LIST_EXTRACT)["foundries"].values()
+        for fam in foundry["families"]
+    }
+    # The extract says when and that it was asked for; a seeded family's entry is unchanged.
+    assert listed["Elm Script"]["added"] == "2026-12-03"
+    assert listed["Elm Script"]["by_request"] is True
+    assert set(listed["Elm Script"]) == set(listed["Dune Display"]) | {"added", "by_request"}
+    fams = families(parse(snap))
+    assert dict(fams["Elm Script"].attrs) == {
+        "added_by_request": "2026-12-03",
+        "foundry": "birch-foundry",
+    }
+    assert "added_by_request" not in dict(fams["Dune Display"].attrs)
+
+
+def test_a_family_added_without_a_request_is_not_marked_as_asked_for(tmp_path: Path) -> None:
+    listed = SYNTH_LIST.replace('license = "OFL"\n', 'license = "OFL"\nadded = "2026-12-03"\n')
+    snap, _ = synth_fetch(tmp_path, write_list(tmp_path, listed))
+    elm = snap.load_json(LIST_EXTRACT)["foundries"]["birch-foundry"]["families"][2]
+    assert (elm["added"], elm["by_request"]) == ("2026-12-03", False)
+    assert "added_by_request" not in dict(families(parse(snap))["Elm Script"].attrs)
+
+
+def test_an_older_snapshot_without_the_request_keys_still_reads() -> None:
+    # Snapshots taken before 2026-12-03 lack `added` and `by_request`; parse reads them strictly.
+    doc = {
+        "schema": 1,
+        "foundries": {
+            "aster-type": {
+                "name": "Aster Type",
+                "url": "https://aster.synth.example",
+                "families": [
+                    {"name": "Aster Sans", "url": ASTER_PAGE, "license": "OFL", "repository": ""}
+                ],
+            }
+        },
+    }
+    (fam,) = read_list(doc).foundries["aster-type"].families
+    assert (fam.added, fam.by_request) == ("", False)
+
+
+def test_the_real_list_marks_its_requested_families() -> None:
+    """Every family added on request says when, and the seeded foundries have none."""
+    cfg = load_list(list_path(SETTINGS, ROOT))
+    asked = {
+        (foundry_id, fam.name): fam.added
+        for foundry_id, foundry in cfg.foundries.items()
+        for fam in foundry.families
+        if fam.by_request
+    }
+    assert asked == {
+        ("anomaly", "OpenMono"): "2026-12-03",
+        ("anomaly", "OpenMono Kinky"): "2026-12-03",
+    }

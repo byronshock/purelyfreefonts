@@ -598,6 +598,10 @@ class FoundryFamily:
     # One Regular font file (https, pinned to a commit), so the Latin gate and L3 can read
     # the family: the list itself carries no files otherwise.
     files: tuple[str, ...] = ()
+    # A family added after the seeding (owner ruling font_requests, 2026-09-29): the day it
+    # joined the list, YYYY-MM-DD, and whether someone asked for it. Never who asked.
+    added: str = ""
+    by_request: bool = False
 
 
 @dataclass(frozen=True, slots=True)

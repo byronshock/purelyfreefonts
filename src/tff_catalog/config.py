@@ -26,6 +26,7 @@ import hashlib
 import math
 import re
 import sys
+from datetime import date
 from typing import Any
 
 from tff_catalog import jsonio
@@ -380,7 +381,11 @@ def check_abstain_scope(cfg: Config) -> None:
 
 
 def check_foundries(f: FoundriesConfig) -> None:
-    """Foundry ids are tokens and every URL is https."""
+    """Foundry ids are tokens, every URL is https, and a family added later says when.
+
+    ``added`` is a real date written YYYY-MM-DD, and a family that came by request
+    (``by_request``, owner ruling font_requests) must give it.
+    """
     for foundry_id, foundry in f.foundries.items():
         where = f"foundries.toml: foundries.{foundry_id}"
         if not _TOKEN.match(foundry_id):
@@ -391,6 +396,19 @@ def check_foundries(f: FoundriesConfig) -> None:
         for url in urls:
             if not _HTTPS.match(url):
                 _fail(where, f"{url!r} is not an https URL")
+        for fam in foundry.families:
+            if fam.added and not _is_iso_day(fam.added):
+                _fail(where, f"{fam.name}: added = {fam.added!r} is not a date, YYYY-MM-DD")
+            if fam.by_request and not fam.added:
+                _fail(where, f"{fam.name}: a family added by request needs its added date")
+
+
+def _is_iso_day(text: str) -> bool:
+    """Whether ``text`` is a real calendar day written exactly YYYY-MM-DD."""
+    try:
+        return date.fromisoformat(text).isoformat() == text
+    except ValueError:
+        return False
 
 
 def check_site(cfg: Config) -> None:

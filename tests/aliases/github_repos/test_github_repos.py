@@ -262,6 +262,26 @@ def test_an_iosevka_spacing_can_count_to_its_own_family() -> None:
         assert gr.target_of(entry, base) == gr.package(family), base
 
 
+def test_openmono_s_release_files_map_as_the_owner_ruled() -> None:
+    """Owner rulings of 2026-12-03 (data/reviews/config): OpenMono Kinky is a family of its
+    own, OpenMono Nerd is the maker's Nerd build of OpenMono, and OpenMonoAll.zip holds both
+    families. The bases are the keys the collector makes of v1.001's five files."""
+    entry = gr.table_index(gr.REPOS)["anomalyco/openmono"]
+    assert (entry.main_channel, entry.default) == (True, None)
+    cases = {
+        ("OpenMono-1.001.zip", "v1.001"): gr.package("OpenMono"),
+        ("OpenMonoKinky-1.001.zip", "v1.001"): gr.package("OpenMono Kinky"),
+        ("OpenMonoNerd-1.001.zip", "v1.001"): gr.build("OpenMono", "nerd"),
+        ("OpenMonoAll-1.001.zip", "v1.001"): gr.bundle("OpenMono", "OpenMono Kinky"),
+        ("OpenMonoAll.zip", "v1.001"): gr.bundle("OpenMono", "OpenMono Kinky"),
+    }
+    for (name, tag), target in cases.items():
+        key = asset_key("anomalyco/openmono", name, tag).key
+        assert gr.target_of(entry, key.split("/", 2)[2]) == target, name
+    # A file the table does not name is left out, not guessed from its prefix.
+    assert gr.target_of(entry, "OpenMonoWide.zip") is None
+
+
 def test_bundles_name_the_newest_release_contents() -> None:
     """Checked 2026-09-26 by listing the zips: Plex v6.4.0 adds Sans TC, Libertinus has
     Serif Initials, and geist-font v1.7.2 and later hold Geist Pixel."""

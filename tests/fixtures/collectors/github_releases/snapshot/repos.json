@@ -65,6 +65,16 @@
     "latest": 0,
     "releases": 0,
     "renamed_to": null,
+    "repo": "anomalyco/openmono",
+    "status": "ok",
+    "total_releases": null
+  },
+  {
+    "api": "rest",
+    "assets": 0,
+    "latest": 0,
+    "releases": 0,
+    "renamed_to": null,
     "repo": "antijingoist/opendyslexic",
     "status": "ok",
     "total_releases": null

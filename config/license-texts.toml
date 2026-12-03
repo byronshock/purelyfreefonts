@@ -500,6 +500,20 @@ texts = ["https://raw.githubusercontent.com/RandomMaerks/Overused-Grotesk/73d02b
 files = ["https://raw.githubusercontent.com/RandomMaerks/Overused-Grotesk/73d02b98d4d9c3cb0532fb0c72f5e1597a46f106/fonts/otf/OverusedGrotesk-Roman.otf"]
 reason = "No source states a license; the owner ruled it qualifies under OFL-1.1 (LIC-overused-grotesk). The designer's repository (RandomMaerks), pinned at its main branch's commit of 2026-10-20, has LICENSE.txt, OFL-1.1 with no Reserved Font Name (Copyright 2023-2025 Bao Nguyen/RandomMaerks), and the font files; the designer's page randommaerks.github.io/typefaces/overused-grotesk names the SIL Open Font License."
 
+# --- families added on request on 2026-12-03 (gate C, data/reviews/config/2026-12-03.toml) -------
+
+[[family]]
+family = "openmono"
+name = "OpenMono"
+texts = ["https://raw.githubusercontent.com/anomalyco/openmono/3eeaab3859c4bc7e4bb1a3502900fcdb6c6cffff/OFL.txt"]
+reason = "A family added on request (request_openmono): config/foundries.toml is its only source, and the list gives no license text. Anomaly's repository, at the commit of release v1.001 that config/foundries.toml pins for its font file, has OFL.txt: OFL-1.1 with no Reserved Font Name (Copyright Renzhi Li, Ahmed Hatem and Anomaly; an Iosevka build). It is a researched text, below."
+
+[[family]]
+family = "openmono-kinky"
+name = "OpenMono Kinky"
+texts = ["https://raw.githubusercontent.com/anomalyco/openmono/3eeaab3859c4bc7e4bb1a3502900fcdb6c6cffff/OFL.txt"]
+reason = "A family added on request with OpenMono (openmono_kinky_own_family), from the same repository and release, under the same OFL.txt."
+
 # --- researched texts --------------------------------------------------------------------------
 
 [[text]]
@@ -603,3 +617,9 @@ sha256 = "d7375e3982a2e0afc471f8900c46ac6ea41b1112de1f5cdb9ca5c820adf25a33"
 licenses = ["GPL-3.0-or-later"]
 url = "https://ftp.gnu.org/gnu/freefont/freefont-ttf-20120503.zip#freefont-20120503/README"
 reason = "GNU FreeFont's README (release 20120503): a description of the fonts and their file formats, and its 'Licensing' section, which grants the GNU GPL 'either version 3 of the License, or (at your option) any later version' and adds the FSF font exception word for word ('As a special exception, if you create a document which uses this font ...'). L3 finds the exception by its canonical text; the GPL grant is a notice, not the GPL's own text. Read whole, it restricts nothing and names no other license."
+
+[[text]]
+sha256 = "1cd7104eb5b154ededc31554380a42d73aff422da1be1e726e3317581b6b4962"
+licenses = ["OFL-1.1"]
+url = "https://raw.githubusercontent.com/anomalyco/openmono/3eeaab3859c4bc7e4bb1a3502900fcdb6c6cffff/OFL.txt"
+reason = "OpenMono's OFL.txt (read 2026-12-03): three copyright lines and the OFL's standard notice, then the OFL-1.1 text word for word, but for one word of the warranty disclaimer: it says 'INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY' where OFL-1.1 says 'TO ANY WARRANTIES'. The permissions and conditions are unchanged, and it names no Reserved Font Name."

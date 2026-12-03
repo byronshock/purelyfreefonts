@@ -62,6 +62,15 @@
       },
       "method": "GET",
       "status": 200,
+      "url": "https://api.github.com/repos/anomalyco/openmono/releases?page=1&per_page=100"
+    },
+    {
+      "body": "empty.json",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "method": "GET",
+      "status": 200,
       "url": "https://api.github.com/repos/antijingoist/opendyslexic/releases?page=1&per_page=100"
     },
     {

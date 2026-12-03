@@ -90,6 +90,14 @@ family = "Ioskeley Mono"
 repo = "alerque/libertinus"
 family = "Libertinus"
 
+# Added on request (owner ruling request_openmono of 2026-12-03): openmono.com and the
+# README send people to these releases. They also carry OpenMono Kinky, a family of its
+# own, and OpenMono Nerd, the maker's Nerd Font build; the github_repos alias miner maps
+# each file.
+[[repos]]
+repo = "anomalyco/openmono"
+family = "OpenMono"
+
 [[repos]]
 repo = "antijingoist/opendyslexic"
 family = "OpenDyslexic"

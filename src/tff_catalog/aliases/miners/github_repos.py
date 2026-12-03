@@ -291,6 +291,16 @@ REPOS: tuple[RepoEntry, ...] = (
         note="every release zip holds the whole set (the first, v6.0, was still named libertine)",
     ),
     repo("andreberg/Meslo-Font", "Meslo LG"),
+    repo(
+        "anomalyco/openmono",
+        None,
+        Rule(r"OpenMono\.zip", package("OpenMono")),
+        Rule(r"OpenMonoKinky\.zip", package("OpenMono Kinky")),
+        Rule(r"OpenMonoNerd\.zip", build("OpenMono", "nerd")),
+        Rule(r"OpenMonoAll\.zip", bundle("OpenMono", "OpenMono Kinky")),
+        note="OpenMono Kinky is a family of its own, and OpenMonoAll.zip holds both families "
+        "and OpenMono Nerd, the maker's Nerd build of OpenMono (owner rulings of 2026-12-03)",
+    ),
     repo("antijingoist/opendyslexic", "OpenDyslexic"),
     repo("arrowtype/recursive", "Recursive"),
     repo("arrowtype/shantell-sans", "Shantell Sans"),

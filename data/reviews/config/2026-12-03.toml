@@ -1,0 +1,46 @@
+# Owner rulings of 2026-12-03, gate C: two fonts asked for under font_requests (data/reviews/site/2026-09-29.toml),
+# which adds accepted families to config/foundries.toml. Asked in chat as one batch of single-select questions,
+# after Claude checked each font against Rules 1-4, D3, D4 and the link policy.
+# Ruled by the owner, Byron Shock; recorded by Claude. Also in AUTHORITY.md (Every qualifying font is listed) and TASK-5.
+
+[request_makeable_sans]
+choice = "a"
+recommended = true
+license_sha256 = "9664b47481ba26f832d47c8d768fdfb9b175f70eb7f2bd236e58157b2db734a2"
+license_url = "https://www.thomasmcgee.co/downloads/MakeableSans-LICENSE.txt"
+page = "https://www.thomasmcgee.co/fonts/makeable-sans"
+recommendation = "a"
+value = "excluded_rule_3"
+ruling = "Makeable Sans, by Thomas McGee, is not listed and stays out of config/foundries.toml. Its license, the Makeable Sans Font License, allows free personal and commercial use, self-hosting and embedding in apps and documents, but it does not let anyone pass the font files on: \"You may not offer the font files or download package to others\" as a font to install or reuse, which it says covers forwarding copies, mirroring the download and listing it in font collections or package registries. That fails Rule 3 (redistributable fonts only). If the license later allows redistribution, the font can be asked for again."
+reason = "Asked for on 2026-12-03 as a font added on request. Claude read the license text that day at license_url (license_sha256 is the sha256 of its bytes): Rule 1 passes, since it allows any personal or commercial use and names no use restriction; Rule 3 fails, as fontopo's terms did (LIC-spdx-licenseref-fontopo-free, 2026-09-29, and redistributable_only, 2026-09-30). The font's page says the same: it sends anyone who wants a copy to that page. The Latin gate was not run, because the font files were not fetched. Of (a) leave it out (Claude's recommendation), (b) leave it out and write to the designer and (c) list it anyway, which would need Rule 3 changed, the owner chose (a)."
+
+[request_openmono]
+choice = "a"
+recommended = true
+commit = "3eeaab3859c4bc7e4bb1a3502900fcdb6c6cffff"
+license_sha256 = "1cd7104eb5b154ededc31554380a42d73aff422da1be1e726e3317581b6b4962"
+page = "https://openmono.com"
+recommendation = "a"
+repository = "https://github.com/anomalyco/openmono"
+value = "accepted"
+ruling = "OpenMono, the monospace family Anomaly made for OpenCode, is accepted as a font added on request. It joins config/foundries.toml with the date it was added and that it came by request, and the releases of anomalyco/openmono are collected as a main-channel repository. Being added is never popularity: it is ranked only when its evidence places it in the catalog, and until then it is listed only once the A-Z list ships (docs/milestone-more-fonts.md). The change merges only after November's run has merged, so that run is not changed (TASK-5)."
+reason = "Asked for on 2026-12-03 as \"OpenCode, the font\". Claude's check that day, on the files of release v1.001 (`commit`): the license is OFL-1.1 with no Reserved Font Name (OFL.txt, `license_sha256`), and name IDs 13 and 14 name only the OFL; OpenMono-Regular.ttf passes the Latin glyph test as extended, with no GF Latin Kernel or Core code point missing and a Latin share of 0.63, and it is monospace. OFL.txt differs from the SPDX text by one word of the warranty disclaimer (\"any\" is missing before \"warranties\"), so config/license-texts.toml records it as a researched text. Its README says no Homebrew cask is available yet; TASK-5 lists what else was known of its sources on 2026-12-01. Of (a) accept OpenMono (Claude's recommendation) and (b) a different font was meant, the owner chose (a)."
+
+[openmono_kinky_own_family]
+choice = "b"
+recommended = false
+recommendation = "a"
+value = "own_family"
+ruling = "OpenMono Kinky is a family of its own. It is listed beside OpenMono in config/foundries.toml, also as added on request. Release files named OpenMonoKinky count toward it. OpenMonoAll.zip, which holds OpenMono, OpenMono Kinky and OpenMono Nerd, is a bundle of OpenMono and OpenMono Kinky, with D2's half credit to each."
+reason = "OpenMono Kinky is OpenMono with eleven letters' alternate shapes as its defaults (the zero, Q, a, f, g, i, l, k, q, x and y). It has its own family name and its own 90 files, in the same repository and releases, and its maker calls it a separate family. Of (a) a build of OpenMono, as Meslo LG DZ is of Meslo LG and JetBrains Mono NL of JetBrains Mono (Claude's recommendation), and (b) a family of its own, as the Iosevka SS01 to SS18 variants are, the owner chose (b). OpenMonoKinky-Regular.ttf at the same commit passes the same license and Latin checks as OpenMono's."
+
+[openmono_links]
+choice = "a"
+recommended = true
+nerd = "https://github.com/anomalyco/openmono/releases"
+nerd_label = "OpenMono Nerd"
+primary = "https://openmono.com"
+recommendation = "a"
+value = "site_and_nerd_releases"
+ruling = "OpenMono's download link is https://openmono.com, the maker's page for the font, which config/foundries.toml gives (link_rules (1), 2026-09-26). OpenMono Nerd, Anomaly's own Nerd Font build in four styles, counts toward OpenMono as a Nerd build by the maker (nerd_builds, 2026-09-29): its link is the maker's releases page, https://github.com/anomalyco/openmono/releases, labelled \"OpenMono Nerd\", the maker's name for it."
+reason = "The link policy allows the designer's page or the repository's releases page, never a release file or /releases/latest (docs/milestone-1.md step 14). Of (a) openmono.com with the releases page for the Nerd build (Claude's recommendation), (b) the releases page for both and (c) openmono.com with no Nerd link, the owner chose (a). Both pages answered HTTP 200 on 2026-12-03, and openmono.com's robots.txt allows every agent. Claude's reading, not asked: OpenMono Kinky takes the same page under the same rule, since that page offers all three families. The Nerd link appears once the alias table marks the OpenMonoNerd release files as OpenMono's Nerd build, at the first run that collects them; links.maker_build would label it \"OpenMono NF\", so the label needs a small change then (TASK-5)."
